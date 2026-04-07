@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management System (TypeScript)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Inventory Management System</h1>
+        
+        <!-- 添加商品表单 -->
+        <div class="form-section">
+            <h2>Add New Item</h2>
+            <form id="addItemForm">
+                <div class="form-group">
+                    <label for="itemName">Item Name:</label>
+                    <input type="text" id="itemName" required>
+                </div>
+                <div class="form-group">
+                    <label for="category">Category:</label>
+                    <select id="category" required>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Furniture">Furniture</option>
+                        <option value="Clothing">Clothing</option>
+                        <option value="Tools">Tools</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="quantity">Quantity:</label>
+                    <input type="number" id="quantity" min="0" required>
+                </div>
+                <div class="form-group">
+                    <label for="price">Price ($):</label>
+                    <input type="number" id="price" min="0" step="0.01" required>
+                </div>
+                <div class="form-group">
+                    <label for="supplier">Supplier:</label>
+                    <input type="text" id="supplier" required>
+                </div>
+                <div class="form-group">
+                    <label for="isHot">Hot Item:</label>
+                    <input type="checkbox" id="isHot">
+                </div>
+                <div class="form-group">
+                    <label for="note">Note:</label>
+                    <textarea id="note"></textarea>
+                </div>
+                <button type="submit">Add Item</button>
+            </form>
+        </div>
+
+        <!-- 搜索栏 -->
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="Search items by name...">
+            <button id="showAllBtn">Show All Items</button>
+            <button id="showHotBtn">Show Hot Items</button>
+        </div>
+
+        <!-- 商品列表 -->
+        <div class="inventory-section">
+            <h2>Inventory List</h2>
+            <div id="inventoryList" class="inventory-grid"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
