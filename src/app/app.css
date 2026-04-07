@@ -1,0 +1,19 @@
+nav {
+  background: #007bff;
+  padding: 1rem;
+  margin-bottom: 2rem;
+}
+nav a {
+  color: white;
+  margin-right: 1.5rem;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}

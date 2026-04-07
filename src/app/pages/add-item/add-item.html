@@ -1,0 +1,25 @@
+<h1>Add New Item</h1>
+
+<form (ngSubmit)="onSubmit()">
+  <div>
+    <label>Item Name</label>
+    <input [(ngModel)]="item.name" name="name" required>
+  </div>
+
+  <div>
+    <label>Category</label>
+    <input [(ngModel)]="item.category" name="category" required>
+  </div>
+
+  <div>
+    <label>Price</label>
+    <input [(ngModel)]="item.price" name="price" required>
+  </div>
+
+  <div>
+    <label>Quantity</label>
+    <input [(ngModel)]="item.quantity" name="quantity" required>
+  </div>
+
+  <button type="submit">Add Item</button>
+</form>
